@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Document</title>
+
+      <style>
+        body{
+            background-image: url(bg3.jpg);
+            background-size:cover ;
+            background-repeat: no-repeat;
+            background-position: center;
+            
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="row justify-content-center align-content-center" style="min-height: 100vh;">
+            <div class="col-md-10">
+                <div class="card bg-dark rounded rounded-3 p-3">
+                    <h1 class="display-1 text-center text-light my-">Al-Quran </h1>
+                    <select name="surah" id="surahList" class="form-select"  onchange="callQuranApi()">
+                   
+ <option value="0"> Al-Fatihah (الفاتحة)</option>
+  <option value="1">    Al-Baqarah (البقرة)</option>
+  <option value="2">Aal-E-Imran (آل عمران)</option>
+  <option value="3">An-Nisa (النساء)</option>
+  <option value="4">Al-Maidah (المائدة)</option>
+  <option value="5"> Al-An'am (الأنعام)</option>
+  <option value="6"> Al-A'raf (الأعراف)</option>
+  <option value="7"> Al-Anfal (الأنفال)</option>
+  <option value="8"> At-Tawbah (التوبة)</option>
+  <option value="9">Yunus (يونس)</option>
+  <option value="10"> Hud (هود)</option>
+  <option value="11"> Yusuf (يوسف)</option>
+  <option value="12"> Ar-Ra'd (الرعد)</option>
+  <option value="13"> Ibrahim (إبراهيم)</option>
+  <option value="14"> Al-Hijr (الحجر)</option>
+  <option value="15"> An-Nahl (النحل)</option>
+  <option value="16"> Al-Isra (الإسراء)</option>
+  <option value="17"> Al-Kahf (الكهف)</option>
+  <option value="18"> Maryam (مريم)</option>
+  <option value="19"> Ta-Ha (طه)</option>
+  <option value="20"> Al-Anbiya (الأنبياء)</option>
+  <option value="21"> Al-Hajj (الحج)</option>
+  <option value="22"> Al-Muminun (المؤمنون)</option>
+  <option value="23"> An-Nur (النور)</option>
+  <option value="24">Al-Furqan (الفرقان)</option>
+  <option value="25"> Ash-Shu'ara (الشعراء)</option>
+  <option value="26"> An-Naml (النمل)</option>
+  <option value="27"> Al-Qasas (القصص)</option>
+  <option value="28"> Al-Ankabut (العنكبوت)</option>
+  <option value="29"> Ar-Rum (الروم)</option>
+  <option value="30"> Luqman (لقمان)</option>
+  <option value="31"> As-Sajda (السجدة)</option>
+  <option value="32"> Al-Ahzab (الأحزاب)</option>
+  <option value="33"> Saba (سبإ)</option>
+  <option value="34"> Fatir (فاطر)</option>
+  <option value="35"> Ya-Sin (يس)</option>
+  <option value="36"> As-Saffat (الصافات)</option>
+  <option value="37">Sad (ص)</option>
+  <option value="38"> Az-Zumar (الزمر)</option>
+  <option value="39"> Ghafir (غافر)</option>
+  <option value="40"> Fussilat (فصلت)</option>
+  <option value="41"> Ash-Shura (الشورى)</option>
+  <option value="42"> Az-Zukhruf (الزخرف)</option>
+  <option value="43"> Ad-Dukhan (الدخان)</option>
+  <option value="44"> Al-Jathiya (الجاثية)</option>
+  <option value="45"> Al-Ahqaf (الأحقاف)</option>
+  <option value="46">Muhammad (محمد)</option>
+  <option value="47"> Al-Fath (الفتح)</option>
+  <option value="48"> Al-Hujurat (الحجرات)</option>
+  <option value="49"> Qaf (ق)</option>
+  <option value="50"> Adh-Dhariyat (الذاريات)</option>
+  <option value="51"> At-Tur (الطور)</option>
+  <option value="52"> An-Najm (النجم)</option>
+  <option value="53"> Al-Qamar (القمر)</option>
+  <option value="54"> Ar-Rahman (الرحمن)</option>
+  <option value="55"> Al-Waqia (الواقعة)</option>
+  <option value="56"> Al-Hadid (الحديد)</option>
+  <option value="57"> Al-Mujadila (المجادلة)</option>
+  <option value="58"> Al-Hashr (الحشر)</option>
+  <option value="59"> Al-Mumtahina (الممتحنة)</option>
+  <option value="60"> As-Saff (الصف)</option>
+  <option value="61"> Al-Jumua (الجمعة)</option>
+  <option value="62"> Al-Munafiqun (المنافقون)</option>
+  <option value="63"> At-Taghabun (التغابن)</option>
+  <option value="64"> At-Talaq (الطلاق)</option>
+  <option value="65"> At-Tahrim (التحريم)</option>
+  <option value="66"> Al-Mulk (الملك)</option>
+  <option value="67"> Al-Qalam (القلم)</option>
+  <option value="68"> Al-Haqqah (الحاقة)</option>
+  <option value="69"> Al-Maarij (المعارج)</option>
+  <option value="70">. Nuh (نوح)</option>
+  <option value="71"> Al-Jinn (الجن)</option>
+  <option value="72"> Al-Muzzammil (المزمل)</option>
+  <option value="73"> Al-Muddaththir (المدثر)</option>
+  <option value="74"> Al-Qiyamah (القيامة)</option>
+  <option value="75"> Al-Insan (الإنسان)</option>
+  <option value="76"> Al-Mursalat (المرسلات)</option>
+  <option value="77"> An-Naba (النبأ)</option>
+  <option value="78"> An-Naziat (النازعات)</option>
+  <option value="79"> Abasa (عبس)</option>
+  <option value="80"> At-Takwir (التكوير)</option>
+  <option value="81"> Al-Infitar (الانفطار)</option>
+  <option value="82"> Al-Mutaffifin (المطففين)</option>
+  <option value="83"> Al-Inshiqaq (الانشقاق)</option>
+  <option value="84"> Al-Buruj (البروج)</option>
+  <option value="85"> At-Tariq (الطارق)</option>
+  <option value="86"> Al-Ala (الأعلى)</option>
+  <option value="87"> Al-Ghashiya (الغاشية)</option>
+  <option value="88"> Al-Fajr (الفجر)</option>
+  <option value="89"> Al-Balad (البلد)</option>
+  <option value="90"> Ash-Shams (الشمس)</option>
+  <option value="91"> Al-Lail (الليل)</option>
+  <option value="92"> Ad-Duha (الضحى)</option>
+  <option value="93"> Ash-Sharh (الشرح)</option>
+  <option value="94"> At-Tin (التين)</option>
+  <option value="95"> Al-Alaq (العلق)</option>
+  <option value="96"> Al-Qadr (القدر)</option>
+  <option value="97"> Al-Bayyina (البينة)</option>
+  <option value="98"> Az-Zalzala (الزلزلة)</option>
+  <option value="99"> Al-Adiyat (العاديات)</option>
+  <option value="100"> Al-Qaria (القارعة)</option>
+  <option value="101"> At-Takathur (التكاثر)</option>
+  <option value="102"> Al-Asr (العصر)</option>
+  <option value="103"> Al-Humaza (الهمزة)</option>
+  <option value="104"> Al-Fil (الفيل)</option>
+  <option value="105"> Quraish (قريش)</option>
+  <option value="106"> Al-Maun (الماعون)</option>
+  <option value="107"> Al-Kawthar (الكوثر)</option>
+  <option value="108"> Al-Kafirun (الكافرون)</option>
+  <option value="109"> An-Nasr (النصر)</option>
+  <option value="110"> Al-Masad (المسد)</option>
+  <option value="113"> Al-Ikhlas (الإخلاص)</option>
+  <option value="114"> Al-Falaq (الفلق)</option>
+  <option value="115"> An-Nas (الناس)</option>
+  
+                    </select>
+                    <div class="text-center text-light my-2" id="view">
+                       
+
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script>
+        let selected_surah = document.getElementById("surahList");
+        let surah = selected_surah.value;
+        console.log(surah)
+
+    //  let surah = JSON.stringify(selected_surah)
+
+         function callQuranApi(){
+
+        // let api = `https://quranapi.pages.dev/api/${surah}.json`
+
+        let api = `https://quranapi.pages.dev/api/${surah}.json`
+
+         let call = async  ()=>{
+
+            console.log(surah)
+
+                let response = await fetch(api)
+
+                let data = await response.json()
+
+                 console.log(data);
+
+                document.querySelector('#view').innerHTML =  
+                `     
+                        <h1>Surah Name : ${data.surahName}  </h1>
+                        <h5>surah Name in Arabic : ${data.surahNameArabic}</h5>
+                        <h5>surah Name Translation : ${data.surahNameTranslation} </h5>
+                        <h5>Revelation Place: ${data.revelationPlace}</h5>
+                          <h5>Total Ayah: ${data.totalAyah}</h5>`  
+
+            }
+            call()
+
+        }
+
+    </script>
+    
+</body>
+</html>
